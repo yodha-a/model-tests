@@ -546,7 +546,7 @@
   },
   {
     "id": 42,
-    "name": "Gloria Lowback",
+    "name": "Gloria LowBack",
     "brand": "SBH",
     "configurable": true,
     "ceramic": false,
@@ -558,7 +558,7 @@
   },
   {
     "id": 44,
-    "name": "Gunncraft",
+    "name": "Gun Craft",
     "brand": "SBH",
     "configurable": false,
     "ceramic": true,
@@ -760,7 +760,7 @@
   },
   {
     "id": 62,
-    "name": "Melina",
+    "name": "Melinda",
     "brand": "SBH",
     "configurable": true,
     "ceramic": true,
@@ -1175,7 +1175,7 @@
   },
   {
     "id": 93,
-    "name": "Surefooted",
+    "name": "Sure Footed",
     "brand": "SBH",
     "configurable": false,
     "ceramic": false,
@@ -1188,7 +1188,7 @@
   },
   {
     "id": 94,
-    "name": "Surefooted A",
+    "name": "Sure Footed A",
     "brand": "SBH",
     "configurable": false,
     "ceramic": false,
@@ -1201,7 +1201,7 @@
   },
   {
     "id": 95,
-    "name": "Surefooted B",
+    "name": "Sure Footed B",
     "brand": "SBH",
     "configurable": false,
     "ceramic": true,
@@ -1214,7 +1214,7 @@
   },
   {
     "id": 96,
-    "name": "Surefooted C",
+    "name": "Sure Footed C",
     "brand": "SBH",
     "configurable": false,
     "ceramic": false,
@@ -1376,7 +1376,7 @@
   },
   {
     "id": 108,
-    "name": "Ying Yang",
+    "name": "Yin Yang",
     "brand": "SBH",
     "configurable": false,
     "ceramic": true,
@@ -1487,7 +1487,7 @@
   },
   {
     "id": 122,
-    "name": "Candy Pop Arm Chair",
+    "name": "Candy Pop - Arm Chair",
     "brand": "SLN",
     "configurable": true,
     "ceramic": false,
@@ -1786,7 +1786,7 @@
   },
   {
     "id": 141,
-    "name": "Fruits Of Paradise Big",
+    "name": "Fruits of Paradise Big",
     "brand": "SLN",
     "configurable": false,
     "ceramic": true,
@@ -1799,7 +1799,7 @@
   },
   {
     "id": 142,
-    "name": "Fruits Of Paradise Mid",
+    "name": "Fruits of Paradise Mid",
     "brand": "SLN",
     "configurable": false,
     "ceramic": true,
@@ -1812,7 +1812,7 @@
   },
   {
     "id": 143,
-    "name": "Fruits Of Paradise Small",
+    "name": "Fruits of Paradise Small",
     "brand": "SLN",
     "configurable": false,
     "ceramic": true,
@@ -2126,7 +2126,7 @@
   },
   {
     "id": 169,
-    "name": "Juke Box (2 Seater L 2 Seater)",
+    "name": "Jukebox (2 Seater L 2 Seater)",
     "brand": "SLN",
     "configurable": true,
     "ceramic": false,
@@ -2139,7 +2139,7 @@
   },
   {
     "id": 168,
-    "name": "Juke Box (2 Seater)",
+    "name": "Jukebox (2 Seater)",
     "brand": "SLN",
     "configurable": true,
     "ceramic": false,
@@ -2152,7 +2152,7 @@
   },
   {
     "id": 171,
-    "name": "Juke Box (3 Seater L 3 Seater)",
+    "name": "Jukebox (3 Seater L 3 Seater)",
     "brand": "SLN",
     "configurable": true,
     "ceramic": false,
@@ -2165,7 +2165,7 @@
   },
   {
     "id": 170,
-    "name": "Juke Box (3 Seater)",
+    "name": "Jukebox (3 Seater)",
     "brand": "SLN",
     "configurable": true,
     "ceramic": false,
@@ -2721,6 +2721,18 @@
     "variants": [212, 213]
   },
   {
+    "id": 215,
+    "name": "Sure Footed",
+    "brand": "SLN",
+    "configurable": false,
+    "ceramic": true,
+    "metal_pvd": false,
+    "metal_paint": true,
+    "veneer": false,
+    "thumbnail_url": "https://raw.githubusercontent.com/yodha-a/model-tests/main/thumbnails/SLN_Surefooted.webp",
+    "model_url": "https://raw.githubusercontent.com/yodha-a/model-tests/main/models/SLN_Surefooted.glb"
+  },
+  {
     "id": 265,
     "name": "Sure Footed A",
     "brand": "SLN",
@@ -2758,18 +2770,6 @@
     "thumbnail_url": "https://raw.githubusercontent.com/yodha-a/model-tests/main/thumbnails/SLN_SUREFOOTED_C.webp",
     "model_url": "https://raw.githubusercontent.com/yodha-a/model-tests/main/models/SLN_SUREFOOTED_C.glb",
     "variants": [265, 266]
-  },
-  {
-    "id": 215,
-    "name": "Surefooted",
-    "brand": "SLN",
-    "configurable": false,
-    "ceramic": true,
-    "metal_pvd": false,
-    "metal_paint": true,
-    "veneer": false,
-    "thumbnail_url": "https://raw.githubusercontent.com/yodha-a/model-tests/main/thumbnails/SLN_Surefooted.webp",
-    "model_url": "https://raw.githubusercontent.com/yodha-a/model-tests/main/models/SLN_Surefooted.glb"
   },
   {
     "id": 216,
