@@ -923,7 +923,7 @@
   },
   {
     "id": 73,
-    "name": "Pebble S",
+    "name": "Pebbles",
     "brand": "SBH",
     "configurable": false,
     "ceramic": false,
@@ -1863,7 +1863,7 @@
   },
   {
     "id": 145,
-    "name": "Grand Napolean",
+    "name": "Grand Nepoleon",
     "brand": "SLN",
     "configurable": true,
     "ceramic": false,
@@ -2264,7 +2264,7 @@
   },
   {
     "id": 179,
-    "name": "Morgan (1 Seater)",
+    "name": "Morgon (1 Seater)",
     "brand": "SLN",
     "configurable": true,
     "ceramic": false,
@@ -2277,7 +2277,7 @@
   },
   {
     "id": 180,
-    "name": "Morgan (2 Seater)",
+    "name": "Morgon (2 Seater)",
     "brand": "SLN",
     "configurable": true,
     "ceramic": false,
@@ -2290,7 +2290,7 @@
   },
   {
     "id": 181,
-    "name": "Morgan (3 Seater)",
+    "name": "Morgon (3 Seater)",
     "brand": "SLN",
     "configurable": true,
     "ceramic": false,
@@ -2493,7 +2493,7 @@
   },
   {
     "id": 193,
-    "name": "Pebble S",
+    "name": "Pebbles",
     "brand": "SLN",
     "configurable": false,
     "ceramic": true,
@@ -2721,20 +2721,8 @@
     "variants": [212, 213]
   },
   {
-    "id": 215,
-    "name": "Surefooted",
-    "brand": "SLN",
-    "configurable": false,
-    "ceramic": true,
-    "metal_pvd": false,
-    "metal_paint": true,
-    "veneer": false,
-    "thumbnail_url": "https://raw.githubusercontent.com/yodha-a/model-tests/main/thumbnails/SLN_Surefooted.webp",
-    "model_url": "https://raw.githubusercontent.com/yodha-a/model-tests/main/models/SLN_Surefooted.glb"
-  },
-  {
     "id": 265,
-    "name": "SUREFOOTED A",
+    "name": "Sure Footed A",
     "brand": "SLN",
     "configurable": false,
     "ceramic": true,
@@ -2747,7 +2735,7 @@
   },
   {
     "id": 266,
-    "name": "SUREFOOTED B",
+    "name": "Sure Footed B",
     "brand": "SLN",
     "configurable": false,
     "ceramic": true,
@@ -2760,7 +2748,7 @@
   },
   {
     "id": 267,
-    "name": "SUREFOOTED C",
+    "name": "Sure Footed C",
     "brand": "SLN",
     "configurable": false,
     "ceramic": true,
@@ -2770,6 +2758,18 @@
     "thumbnail_url": "https://raw.githubusercontent.com/yodha-a/model-tests/main/thumbnails/SLN_SUREFOOTED_C.webp",
     "model_url": "https://raw.githubusercontent.com/yodha-a/model-tests/main/models/SLN_SUREFOOTED_C.glb",
     "variants": [265, 266]
+  },
+  {
+    "id": 215,
+    "name": "Surefooted",
+    "brand": "SLN",
+    "configurable": false,
+    "ceramic": true,
+    "metal_pvd": false,
+    "metal_paint": true,
+    "veneer": false,
+    "thumbnail_url": "https://raw.githubusercontent.com/yodha-a/model-tests/main/thumbnails/SLN_Surefooted.webp",
+    "model_url": "https://raw.githubusercontent.com/yodha-a/model-tests/main/models/SLN_Surefooted.glb"
   },
   {
     "id": 216,
@@ -2884,7 +2884,7 @@
   },
   {
     "id": 224,
-    "name": "Wonder Wave Lux (2200A)",
+    "name": "Wonder Wave Luxe (2200A)",
     "brand": "SLN",
     "configurable": false,
     "ceramic": true,
@@ -2897,7 +2897,7 @@
   },
   {
     "id": 225,
-    "name": "Wonder Wave Lux (2200B)",
+    "name": "Wonder Wave Luxe (2200B)",
     "brand": "SLN",
     "configurable": false,
     "ceramic": true,
@@ -2910,7 +2910,7 @@
   },
   {
     "id": 226,
-    "name": "Wonder Wave Lux (2200C)",
+    "name": "Wonder Wave Luxe (2200C)",
     "brand": "SLN",
     "configurable": false,
     "ceramic": true,
